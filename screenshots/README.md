@@ -1,0 +1,3 @@
+# Local evidence
+
+The automated Edge run captured dashboard.png, register.png, complaints.png, details.png, edit.png, status.png, filters.png, mobile.png, api.png using an isolated API and fictional records. The API image shows the stats response. For fresh manual captures use these names in a separate folder and compare before replacing the originals. Capture genuine Code0 reviews separately as code0-01.png through code0-05.png. Crop account names, paths and secrets. Review each file before adding it to Git.
